@@ -1,7 +1,5 @@
-# Portfolio d'Anis Sekhriou
+# Vidéos du portfolio d'Anis Sekhriou
 
-Site en ligne : https://anounous46-coder.github.io/portfolio-anis-sekhriou/
+Le site est maintenant à https://portfolio-anis-sekhriou.github.io/
 
-- Tout le texte et la liste des vidéos se remplissent dans `contenu.js`.
-- Les vidéos récentes sont à côté de `index.html`. Les 39 premières sont restées dans le dépôt `anis-sekhriou`, dont l'ancienne adresse redirige ici.
-- `apercus/` contient un extrait de 6 secondes sans son par vidéo, et `images/` une image fixe du même nom.
+Ce dépôt garde deux rôles : `index.html` redirige l'ancien lien, et ses vidéos sont lues par le nouveau site. **Ne pas le supprimer ni le renommer.** Les autres fichiers sont une ancienne copie et ne servent plus.
